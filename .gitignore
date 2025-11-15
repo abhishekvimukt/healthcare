@@ -1,0 +1,27 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Common venv folders (OneDrive weirdness)
+Lib/
+Scripts/
+Include/
+site-packages/
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Others
+*.egg-info/
+dist/
+build/
