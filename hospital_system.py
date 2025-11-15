@@ -46,7 +46,7 @@ class HospitalQueueSystem:
       - Discharge patient
       - Auto allocate next waiting patient
       - Predict wait times
-      - Snapshots for UI
+
     """
 
     def __init__(self, total_beds: int, bed_types: Dict[str, int] = None):
